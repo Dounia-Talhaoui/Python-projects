@@ -11,6 +11,9 @@ Beispiele:
   python outlook_domain_cleanup.py beispiel.de                # Posteingang durchsuchen und verschieben
   python outlook_domain_cleanup.py beispiel.de --all-folders  # alle Ordner des Standardpostfachs
   python outlook_domain_cleanup.py beispiel.de --subdomains   # auch news.beispiel.de usw.
+
+Durchführung: Öffne Windows powershell und tippe ein cd "Dateipfad der Datei"
+Nutze eines Der Beispiele drüber und lasse das Skript laufen
 """
 
 import argparse
